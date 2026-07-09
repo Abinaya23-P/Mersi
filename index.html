@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    margin:0;
+    background:black;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+h1{
+    font-size:70px;
+    font-weight:bold;
+    background:linear-gradient(
+        to bottom,
+        #6EC6FF 0%, #6EC6FF 25%,
+        white 25%, white 50%,
+        #6EC6FF 50%, #6EC6FF 75%,
+        white 75%, white 100%);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.ball{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    animation:spin 2s linear infinite;
+}
+
+@keyframes spin{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>LIONEL MESSI</h1>
+
+    <img class="ball"
+    src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Soccerball.svg"
+    alt="Football">
+</div>
+
+</body>
+</html>
